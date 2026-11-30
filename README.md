@@ -7,9 +7,9 @@
 <h3 align="center">Agentic AI Architect · Multi-Agent Systems · RAG & LLM Engineer · Full Stack Developer · Founder @ Digineticx</h3>
 
 <p align="center">
-  <a href="https://tayyabshoukat.vercel.app"><img src="https://img.shields.io/badge/Portfolio-tayyabshoukat.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://linkedin.com/in/tayyab-shoukat-58b742118"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:tayyab.shoukat.dev@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a target="_blank" rel="noopener noreferrer" href="https://tayyabshoukat.vercel.app"><img src="https://img.shields.io/badge/Portfolio-tayyabshoukat.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a target="_blank" rel="noopener noreferrer" href="https://linkedin.com/in/tayyab-shoukat-58b742118"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a target="_blank" rel="noopener noreferrer" href="mailto:tayyab.shoukat.dev@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 <p align="center">
@@ -93,12 +93,12 @@ I'm a full stack developer and AI engineer with **~8 years of experience** build
 ### 🤝 Let's Work Together
 
 I'm open to **remote full-time roles** and **freelance/contract projects** in agentic AI, RAG and full stack development.
-The fastest way to reach me is **[tayyab.shoukat.dev@gmail.com](mailto:tayyab.shoukat.dev@gmail.com)** or **[LinkedIn](https://linkedin.com/in/tayyab-shoukat-58b742118)**.
+The fastest way to reach me is <a target="_blank" rel="noopener noreferrer" href="mailto:tayyab.shoukat.dev@gmail.com"><b>tayyab.shoukat.dev@gmail.com</b></a> or <a target="_blank" rel="noopener noreferrer" href="https://linkedin.com/in/tayyab-shoukat-58b742118"><b>LinkedIn</b></a>.
 
 <p align="center">
-  <a href="https://linkedin.com/in/tayyab-shoukat-58b742118"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://fb.com/tayyab.shoukat.oo7"><img src="https://img.shields.io/badge/Facebook-1877F2?style=flat&logo=facebook&logoColor=white" alt="Facebook" /></a>
-  <a href="https://instagram.com/tayyabshoukat588"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a target="_blank" rel="noopener noreferrer" href="https://linkedin.com/in/tayyab-shoukat-58b742118"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a target="_blank" rel="noopener noreferrer" href="https://fb.com/tayyab.shoukat.oo7"><img src="https://img.shields.io/badge/Facebook-1877F2?style=flat&logo=facebook&logoColor=white" alt="Facebook" /></a>
+  <a target="_blank" rel="noopener noreferrer" href="https://instagram.com/tayyabshoukat588"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
 
 <p align="center"><i>✨ Building the future with AI agents, automation and full stack engineering 🚀</i></p>
