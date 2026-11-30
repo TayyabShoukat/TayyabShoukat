@@ -24,7 +24,7 @@
 
 I'm a full stack developer and AI engineer with **~8 years of experience** building production software. Since founding **Digineticx** in 2017, I've shipped web platforms, business tools and, more recently, AI systems that do real work inside real workflows.
 
-- 🤖 **Agentic AI:** multi-agent systems with **LangGraph** and **LangChain**: planning, tool use, memory and human-in-the-loop flows
+- 🤖 **Agentic AI:** multi-agent systems with **LangGraph**, **LangChain** and **Google ADK**: planning, tool use, memory and human-in-the-loop flows
 - 📚 **RAG & LLMs:** retrieval pipelines, embeddings, vector search and LLM integrations running in production
 - 🌐 **Full stack:** **React, Next.js, TypeScript** on the front, **FastAPI** and **Node.js** on the back, **PostgreSQL** underneath
 - ☁️ **Delivery:** microservices, Docker, Kubernetes, and deployments on AWS, GCP and Vercel
@@ -41,6 +41,7 @@ I'm a full stack developer and AI engineer with **~8 years of experience** build
 <p>
   <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph" />
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/Google%20ADK-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google ADK" />
   <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI" />
   <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
   <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
