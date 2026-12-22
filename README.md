@@ -3,7 +3,6 @@
 </p>
 
 
-
 <h1 align="center">Hi 👋, I'm Tayyab Shoukat</h1>
 
 <h3 align="center">Agentic AI Architect · Multi-Agent Systems · RAG & LLM Engineer · Full Stack Developer · Founder @ Digineticx</h3>
